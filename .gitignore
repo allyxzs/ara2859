@@ -1,0 +1,23 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.cache/
+
+# Local-first exports and private heritage notes
+*.local.json
+private-notes/
+exports/
+*.bak
